@@ -1,0 +1,88 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product\ Sans\ Regular.ttf);
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1e1e, #787676);
+}
+#web_calculator_container{
+    width: 26.5vw;
+    height: 80vh;
+    background-color: black;
+    border-radius: 3vw;
+    border: 8px double gray;
+    position: relative;
+    top: 10vh;
+    left: 36vw;
+}
+#web_calculator_heading{
+    font-size: 3vw;
+    text-align: center;
+    background-image: linear-gradient(white,lightblue);
+    background-clip: text;
+    color: transparent;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
+}
+.style_button{
+    font-size: 2vw;
+    outline: none;
+    border: none;
+    border-radius: 0.3vw;
+    background-color: white;
+    box-shadow: inset -0.3vw -0.3vw 0.3vw gray;
+    transition: transform 250ms;
+}
+.input_boxes{
+    width: 11vw;
+    height: 5.5vh;
+    font-size: 1.2vw;
+    margin-left: 1.1vw;
+    padding-left: 0.5vw;
+    outline: none;
+    border: none;
+    border-radius: 0.3vw;
+    background-color: white;
+    box-shadow: inset -0.3vw -0.3vw 0.3vw gray;
+    transition: transform 250ms;
+}
+.operation_buttons{
+    width: 5.5vw;
+    height: 4vw;
+    margin-left: 2vw;
+}
+.buttons{
+    width: 4vw;
+    height: 4vw;
+    margin-left: 2vw;
+    transition: transform 250ms;
+}
+.buttons:active,.style_button:active{
+    transform: scale(0.95);
+}
+#output_container{
+    width: 16.5vw;
+    height: 3.5vw;
+    color: lightgray;
+    text-align: center;
+    padding-top: 1vh;
+    position: relative;
+    right: -6.2vw;
+    top: -4vw;
+    font-size: 2vw;
+    outline: none;
+    border: none;
+    border-radius: 0.3vw;
+    background-color: white;
+    box-shadow: inset -0.3vw -0.3vw 0.3vw gray;
+}
+#division_button{
+    margin-left: 5.2vw;
+}
